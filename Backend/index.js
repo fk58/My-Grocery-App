@@ -33,6 +33,10 @@ app.use("/api/cart", cartRoute);
 app.use("/api/address", addressRoutes);
 app.use("/api/order", orderRoutes);
 
+app.get('/', (req, res) => {
+  res.send('✅ Backend API is working!');
+});
+
 const PORT = process.env.PORT || 5000;
 app.listen(PORT, () => {
   connectDB();
